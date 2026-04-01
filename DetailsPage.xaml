@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PolitikusokMaui.DetailsPage"
+             Title="Politikus Részletei">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Frame CornerRadius="10" Padding="0" IsClippedToBounds="True" HorizontalOptions="Center">
+                <Image Source="{Binding KepUrl}" 
+                       WidthRequest="250" 
+                       HeightRequest="250" 
+                       Aspect="AspectFill" />
+            </Frame>
+
+            <Label Text="{Binding Nev}" FontSize="28" FontAttributes="Bold" HorizontalOptions="Center" HorizontalTextAlignment="Center"/>
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="10">
+                <Label Text="{Binding Part_Nev}" FontSize="18" TextColor="#2196F3" FontAttributes="Bold"/>
+                <Label Text="{Binding Part_Rovidites}" FontSize="18" TextColor="Gray"/>
+            </HorizontalStackLayout>
+
+            <BoxView HeightRequest="1" Color="LightGray" />
+
+            <Grid ColumnDefinitions="Auto, *" RowDefinitions="Auto, Auto, Auto, Auto" RowSpacing="10" ColumnSpacing="10">
+                <Label Grid.Row="0" Grid.Column="0" Text="Tisztség:" FontAttributes="Bold" />
+                <Label Grid.Row="0" Grid.Column="1" Text="{Binding Tisztseg}" />
+
+                <Label Grid.Row="1" Grid.Column="0" Text="Kerület:" FontAttributes="Bold" />
+                <Label Grid.Row="1" Grid.Column="1" Text="{Binding Valasztokerulet}" />
+
+                <Label Grid.Row="2" Grid.Column="0" Text="Született:" FontAttributes="Bold" />
+                <Label Grid.Row="2" Grid.Column="1" Text="{Binding Szuletesi_Ev}" />
+
+                <Label Grid.Row="3" Grid.Column="0" Text="Végzettség:" FontAttributes="Bold" />
+                <Label Grid.Row="3" Grid.Column="1" Text="{Binding Vegzettseg}" />
+            </Grid>
+
+            <Label Text="Leírás" FontSize="20" FontAttributes="Bold" Margin="0,10,0,0"/>
+            <Label Text="{Binding Leiras}" FontSize="16" />
+
+            <Label Text="{Binding Utolso_Frissites, StringFormat='Frissítve: {0:yyyy.MM.dd HH:mm}'}" 
+                   FontSize="12" 
+                   TextColor="Gray" 
+                   HorizontalOptions="End" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

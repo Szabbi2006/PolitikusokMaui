@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PolitikusokMaui.MiniszterelnokSzavazasPage"
+             Title="Miniszterelnök Választás">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="15">
+            <Label Text="Ki legyen Magyarország miniszterelnöke?" 
+                   FontSize="22" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center"
+                   Margin="0,0,0,20" />
+
+            <RadioButton x:Name="rbOrban" Content="Orbán Viktor" />
+            <RadioButton x:Name="rbMagyar" Content="Magyar Péter" />
+            <RadioButton x:Name="rbToroczkai" Content="Toroczkai László" />
+            <RadioButton x:Name="rbDobrev" Content="Dobrev Klára" />
+            <RadioButton x:Name="rbKovacs" Content="Kovács Gergely" />
+            <RadioButton x:Name="rbBalint" Content="Bálint Szabolcs" />
+
+            <Button Text="Szavazat leadása" 
+                    Clicked="OnMESzavazasClicked" 
+                    BackgroundColor="#E91E63" 
+                    TextColor="White" 
+                    HeightRequest="50"
+                    CornerRadius="10"
+                    Margin="0,30,0,0" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="PolitikusokMaui.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:PolitikusokMaui"
+    Shell.FlyoutBehavior="Disabled">
+
+    <TabBar>
+        <Tab Title="Politikusok" Icon="dotnet_bot.svg">
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}" />
+        </Tab>
+
+        <Tab Title="Pártok" Icon="dotnet_bot.svg">
+            <ShellContent ContentTemplate="{DataTemplate local:SzavazasPage}" />
+        </Tab>
+
+        <Tab Title="Miniszterelnök" Icon="dotnet_bot.svg">
+            <ShellContent ContentTemplate="{DataTemplate local:MiniszterelnokSzavazasPage}" />
+        </Tab>
+    </TabBar>
+
+</Shell>
